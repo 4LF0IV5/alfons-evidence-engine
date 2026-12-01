@@ -1,0 +1,26 @@
+{
+  "snapshot": "2026-12-01",
+  "upstream_baseline": "https://github.com/NousResearch/hermes-agent/tree/ee2ed10ef554640ea6fdfb01c319e1a2fcd24823",
+  "source": "Reviewed alfons-development export; code hashes match the installed plugin. License notice retained from reviewed export.",
+  "files": {
+    "evidence_receipt.py": {
+      "source_file": "turn_frame.py",
+      "source_sha256": "76a1db5e2d19508e334e037e4747b1c7ed56d4a7653fff021acc74fae79d5d40",
+      "export_sha256": "8010ba6bab6cd9d5451dd1e737b77414849fa4cc901b41b8d94717b42c35bd67",
+      "adaptation": "Exact source bytes of lines 393-1077; standalone standard-library header added."
+    },
+    "criterion_oracles.py": {
+      "source_file": "criterion_oracles.py",
+      "source_sha256": "e98ce6b27013bffc0b721a096de374a1072c7a8dde78942926e4e6594264f3c8",
+      "export_sha256": "e98ce6b27013bffc0b721a096de374a1072c7a8dde78942926e4e6594264f3c8",
+      "adaptation": "Byte-identical."
+    },
+    "third_party/HERMES-LICENSE.txt": {
+      "source_file": "third_party/HERMES-LICENSE.txt",
+      "source_sha256": "e29dfaf6905a8d396a58ea4bd84ad27057756bbd9599b5bec0971ae34d2a2118",
+      "export_sha256": "e29dfaf6905a8d396a58ea4bd84ad27057756bbd9599b5bec0971ae34d2a2118",
+      "adaptation": "Byte-identical upstream notice from reviewed development export."
+    }
+  },
+  "new_files": "README.md, demo.py, offline_engine.py, tests/test_engine.py, .gitignore, audit.py: newly written synthetic offline scaffolding; not installed Hermes code."
+}
